@@ -1,0 +1,12 @@
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\controller\DesarrolladoraController.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\controller\VideojuegoController.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\entity\Desarrolladora.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\entity\Videojuego.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\enums\Genero.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\exception\GlobalExceptionHandler.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\exception\ResourceNotFoundException.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\GamestoreApplication.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\repository\DesarrolladoraRepository.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\repository\VideojuegoRepository.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\services\DesarrolladoraService.java
+C:\Users\samue\Downloads\gamestore\src\main\java\com\gamestore\services\VideojuegoService.java
